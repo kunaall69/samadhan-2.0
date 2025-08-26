@@ -86,7 +86,7 @@ Check off as you progress:
 
 ☑ Day 5 - Api returning a list of students (JSON)
 
-☐ Day 6 - Profile Card Component
+☑ Day 6 - Profile Card Component
 
 ☐ Day 7 - Counter + Live Text Preview
 
