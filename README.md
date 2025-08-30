@@ -88,7 +88,7 @@ Check off as you progress:
 
 ☑ Day 6 - Profile Card Component
 
-☐ Day 7 - Counter + Live Text Preview
+☑ Day 7 - Counter + Live Text Preview
 
 ☐ Day 8 - To-Do List (local state only)
 
