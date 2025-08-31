@@ -1,165 +1,70 @@
-🌀 SAMADHAN 2.0
-A Modern Solution for Smarter Problem-Solving 🚀
-📌 Description
+# Getting Started with Create React App
 
-Samadhan 2.0 is a 21-day coding challenge + project building sprint, created during the Samadhan Hackathon (Elimination Round).
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-It’s designed for:
+## Available Scripts
 
-👩‍💻 Developers & students who want hands-on learning
+In the project directory, you can run:
 
-🚀 Hackathon participants preparing fast
+### `npm start`
 
-🎯 Anyone looking to strengthen JavaScript & full-stack skills
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-By the end of this journey, you will have:
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-Confidence in JavaScript fundamentals & ES6+ features
+### `npm test`
 
-Experience in Node.js, Express & React
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-Ability to build real-world apps (Chat App, E-commerce, Portfolio, etc.)
+### `npm run build`
 
-✨ Features
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-📅 21 Days of Progressive Challenges
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-🛠 Frontend + Backend + Database + Auth
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-⚡ Real-world apps (Chat App, E-commerce, Portfolio)
+### `npm run eject`
 
-🌍 Deployment-ready (Vercel, Netlify, Heroku, Docker)
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-🔐 Authentication with JWT, Firebase, Auth0
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-⚙️ Installation
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-Clone the Repository:- git clone https://github.com/anasmansuri19/samadhan-2.0.git
-cd samadhan-2.0
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-Install Dependencies:-npm install
+## Learn More
 
-Run The Project:-npm start
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-🚀 Usage
+### Code Splitting
 
-Each folder represents a Daily Challenge:
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
+### Analyzing the Bundle Size
 
-| Day | Topic                  | Path             |
-| --- | ---------------------- | ---------------- |
-| 1   | JS Basics              | `Day1/script.js` |
-| 2   | Functions & Loops      | `Day2/script.js` |
-| 3   | Arrays & Objects       | `Day3/script.js` |
-| 4   | Node.js Intro          | `Day4/script.js` |
-| 5   | Express Basics         | `Day5/script.js` |
-| 6   | React Setup            | `Day6/`          |
-| 7   | State Management       | `Day7/`          |
-| 8   | To-Do List (local)     | `Day8/`          |
-| 9   | Fetch API + useEffect  | `Day9/`          |
-| 10  | Styling Components     | `Day10/`         |
-| 11  | Backend CRUD           | `Day11/`         |
-| 12  | To-Do Fullstack        | `Day12/`         |
-| 13  | Database Basics        | `Day13/`         |
-| 14  | Auth Backend           | `Day14/`         |
-| 15  | Fullstack + Auth       | `Day15/`         |
-| 16  | E-commerce Store       | `Day16/`         |
-| 17  | Real-time Chat         | `Day17/`         |
-| 18  | Task Manager           | `Day18/`         |
-| 19  | Social Media Dashboard | `Day19/`         |
-| 20  | Weather App + Maps     | `Day20/`         |
-| 21  | Portfolio Website      | `Day21/`         |
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
+### Making a Progressive Web App
 
-✅ To-Do Progress Tracker
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-Check off as you progress:
+### Advanced Configuration
 
-☑ Day 1 - Print student details from an object
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-☑ Day 2 - Find highest marks from an array
+### Deployment
 
-☑ Day 3 - Simple student marks calculator
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-☑ Day 4 - API returning "Hello, World!"
+### `npm run build` fails to minify
 
-☑ Day 5 - Api returning a list of students (JSON)
-
-☑ Day 6 - Profile Card Component
-
-☑ Day 7 - Counter + Live Text Preview
-
-☐ Day 8 - To-Do List (local state only)
-
-☐ Day 9 - Student Directory (backend + frontend)
-
-☐ Day 10 - Styled Product Card List
-
-☐ Day 11 - Student CRUD API
-
-☐ Day 12 - To-Do App (with Node backend)
-
-☐ Day 13 - Notes App (full stack CRUD)
-
-☐ Day 14 - Backend Only-Auth (register/login user)
-
-☐ Day 15 - Complete Full Stack App With Authentication
-
-☐ Day 16 - Build a Complete Online Store
-
-☐ Day 17 - Build A Chat Application With Real Time Feature
-
-☐ Day 18 - Create Trello-Like Project Managment Tool
-
-☐ Day 19 - Build A Social Platform With User Interaction
-
-☐ Day 20 - Create A Weather Forecast App With Location Features
-
-☐ Day 21 - Build Your Professional Devloper Portfolio
-
-
-⚡ Configuration
-
-Backend → Node.js + Express
-
-Database → MongoDB / MySQL / PostgreSQL
-
-Authentication → JWT / Firebase / Auth0
-
-Frontend → React + TailwindCSS
-
-Add a .env file for API keys, DB connection, and auth secrets.
-
-
-🤝 Contributing
-
-Contributions are welcome 🎉
-
-Fork the repo
-
-Create your branch (git checkout -b feature-name)
-
-Commit changes (git commit -m "Added feature")
-
-Push branch (git push origin feature-name)
-
-Open Pull Request 🚀
-
-
-📜 License
-
-Licensed under the MIT License.
-
-📬 Contact
-
-👤 Author: Anas Mansuri
-
-🌐 GitHub: anasmansuri19
-
-
-📌 Version
-
-2.0.0
-
-
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
